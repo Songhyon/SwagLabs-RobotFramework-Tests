@@ -2,6 +2,7 @@
 *** Settings ***
 Documentation    TS-07: Successful checkout with valid information.
 Library          RPA.Browser.Selenium
+Task Teardown    Close All Browsers
 
 *** Variables ***
 ${URL}            https://www.saucedemo.com 
@@ -21,6 +22,15 @@ TS-07: Successful checkout with valid information
     Enter checkout information
     Review and finish order
     Verify order confirmation
+
+ Checkout with missing postal code 
+    Open the Swag Labs website
+    Log in
+    Add product to cart
+    Open shopping cart
+    Start checkout
+    Enter checkout information without postal code
+    Verify postal code error
 
 *** Keywords ***
 
@@ -68,4 +78,12 @@ Review and finish order
 Verify order confirmation
     Wait Until Page Contains    Thank you for your order!
     Page Should Contain    Thank you for your order!
-    Close Browser
+
+
+Enter checkout information without postal code
+    Input Text    id:first-name    ${FIRST_NAME}
+    Input Text    id:last-name     ${LAST_NAME}
+    Click Button    id:continue
+
+Verify postal code error
+    Wait Until Page Contains    Error: Postal Code is required

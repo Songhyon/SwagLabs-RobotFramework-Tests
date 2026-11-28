@@ -1,188 +1,321 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.5.1 (Python 3.15.2 on darwin)" generated="2026-11-27T15:13:28.390868" rpa="true" schemaversion="5">
+<robot generator="Robot 7.5.1 (Python 3.15.2 on darwin)" generated="2026-11-28T18:17:45.406475" rpa="true" schemaversion="5">
 <suite id="s1" name="Checkout" source="/Users/oonakarkkainen/Documents/SwagLabs-RobotFramework-Tests/tests/checkout/checkout.robot">
-<test id="s1-t1" name="TS-07: Successful checkout with valid information" line="15">
+<test id="s1-t1" name="TS-07: Successful checkout with valid information" line="16">
 <kw name="Open the Swag Labs website">
 <kw name="Create Dictionary" owner="BuiltIn">
-<msg time="2026-11-27T15:13:28.654824" level="INFO">${prefs} = {'credentials_enable_service': False, 'profile.password_manager_enabled': False, 'profile.password_manager_leak_detection': False}</msg>
+<msg time="2026-11-28T18:17:45.656892" level="INFO">${prefs} = {'credentials_enable_service': False, 'profile.password_manager_enabled': False, 'profile.password_manager_leak_detection': False}</msg>
 <var>${prefs}</var>
 <arg>credentials_enable_service=${False}</arg>
 <arg>profile.password_manager_enabled=${False}</arg>
 <arg>profile.password_manager_leak_detection=${False}</arg>
 <doc>Creates and returns a dictionary based on the given `items`.</doc>
-<status status="PASS" start="2026-11-27T15:13:28.654570" elapsed="0.000277"/>
+<status status="PASS" start="2026-11-28T18:17:45.656650" elapsed="0.000263"/>
 </kw>
 <kw name="Open Available Browser" owner="RPA.Browser.Selenium">
-<msg time="2026-11-27T15:13:28.929737" level="INFO">Downloaded webdriver to: /Users/oonakarkkainen/.robocorp/webdrivers/.wdm/drivers/chromedriver/mac-arm64/158.0.8127/chromedriver-mac-arm64/chromedriver</msg>
-<msg time="2026-11-27T15:13:29.104791" level="INFO">Webdriver version taken into use: ChromeDriver 158.0.8127.88 (0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e-refs/branch-heads/8127_36@{#32})
+<msg time="2026-11-28T18:17:47.020704" level="INFO">Downloaded webdriver to: /Users/oonakarkkainen/.robocorp/webdrivers/.wdm/drivers/chromedriver/mac-arm64/158.0.8127/chromedriver-mac-arm64/chromedriver</msg>
+<msg time="2026-11-28T18:17:47.202314" level="INFO">Webdriver version taken into use: ChromeDriver 158.0.8127.88 (0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e-refs/branch-heads/8127_36@{#32})
 </msg>
-<msg time="2026-11-27T15:13:29.107405" level="INFO">Creating an instance of the Chrome WebDriver.</msg>
-<msg time="2026-11-27T15:13:30.277623" level="INFO">Created chrome browser (version 158.0.8127) with arguments: --disable-dev-shm-usage --disable-web-security --allow-running-insecure-content --no-sandbox</msg>
-<msg time="2026-11-27T15:13:30.277735" level="INFO" html="true">&lt;p&gt;Attempted combinations:&lt;/p&gt;&lt;div class="doc"&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Browser&lt;/th&gt;&lt;th&gt;Download&lt;/th&gt;&lt;th&gt;Error&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;chrome&lt;/td&gt;&lt;td&gt;False&lt;/td&gt;&lt;td&gt;Message: Webdriver executable 'chromedriver' is not in PATH (with disabled Selenium Manager)
+<msg time="2026-11-28T18:17:47.206525" level="INFO">Creating an instance of the Chrome WebDriver.</msg>
+<msg time="2026-11-28T18:17:48.670683" level="INFO">Created chrome browser (version 158.0.8127) with arguments: --disable-dev-shm-usage --disable-web-security --allow-running-insecure-content --no-sandbox</msg>
+<msg time="2026-11-28T18:17:48.670900" level="INFO" html="true">&lt;p&gt;Attempted combinations:&lt;/p&gt;&lt;div class="doc"&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Browser&lt;/th&gt;&lt;th&gt;Download&lt;/th&gt;&lt;th&gt;Error&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;chrome&lt;/td&gt;&lt;td&gt;False&lt;/td&gt;&lt;td&gt;Message: Webdriver executable 'chromedriver' is not in PATH (with disabled Selenium Manager)
 &lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;chrome&lt;/td&gt;&lt;td&gt;True&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;</msg>
-<msg time="2026-11-27T15:13:30.277790" level="INFO">Opening url 'https://www.saucedemo.com'</msg>
+<msg time="2026-11-28T18:17:48.671002" level="INFO">Opening url 'https://www.saucedemo.com'</msg>
 <arg>${URL}</arg>
 <arg>browser_selection=chrome</arg>
 <arg>preferences=${prefs}</arg>
 <doc>Attempts to open a browser on the user's device from a set of
 supported browsers. Automatically downloads a corresponding webdriver
 if none is already installed.</doc>
-<status status="PASS" start="2026-11-27T15:13:28.654987" elapsed="2.094097"/>
+<status status="PASS" start="2026-11-28T18:17:45.657045" elapsed="3.318470"/>
 </kw>
-<status status="PASS" start="2026-11-27T15:13:28.654163" elapsed="2.095234"/>
+<status status="PASS" start="2026-11-28T18:17:45.656271" elapsed="3.319434"/>
 </kw>
 <kw name="Log in">
 <kw name="Input Text" owner="RPA.Browser.Selenium">
-<msg time="2026-11-27T15:13:30.750504" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<msg time="2026-11-28T18:17:48.976653" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
 <arg>id:user-name</arg>
 <arg>${USERNAME}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-27T15:13:30.750159" elapsed="0.106735"/>
+<status status="PASS" start="2026-11-28T18:17:48.976303" elapsed="0.101590"/>
 </kw>
 <kw name="Input Password" owner="RPA.Browser.Selenium">
-<msg time="2026-11-27T15:13:30.857222" level="INFO">Typing password into text field 'id:password'.</msg>
-<msg time="2026-11-27T15:13:30.867627" level="INFO">Temporally setting log level to: NONE</msg>
+<msg time="2026-11-28T18:17:49.078313" level="INFO">Typing password into text field 'id:password'.</msg>
+<msg time="2026-11-28T18:17:49.088495" level="INFO">Temporally setting log level to: NONE</msg>
 <arg>id:password</arg>
 <arg>${PASSWORD}</arg>
 <doc>Types the given password into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-27T15:13:30.857042" elapsed="0.031302"/>
+<status status="PASS" start="2026-11-28T18:17:49.078117" elapsed="0.029820"/>
 </kw>
 <kw name="Click Button" owner="RPA.Browser.Selenium">
-<msg time="2026-11-27T15:13:30.888601" level="INFO">Clicking button 'id:login-button'.</msg>
+<msg time="2026-11-28T18:17:49.108185" level="INFO">Clicking button 'id:login-button'.</msg>
 <arg>id:login-button</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-27T15:13:30.888466" elapsed="0.042476"/>
+<status status="PASS" start="2026-11-28T18:17:49.108050" elapsed="0.036156"/>
 </kw>
-<status status="PASS" start="2026-11-27T15:13:30.749853" elapsed="0.181182"/>
+<status status="PASS" start="2026-11-28T18:17:48.976053" elapsed="0.168235"/>
 </kw>
 <kw name="Add product to cart">
 <kw name="Wait Until Element Is Visible" owner="RPA.Browser.Selenium">
 <arg>id:add-to-cart-sauce-labs-backpack</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2026-11-27T15:13:30.931745" elapsed="0.107070"/>
+<status status="PASS" start="2026-11-28T18:17:49.144809" elapsed="0.115802"/>
 </kw>
 <kw name="Click Button" owner="RPA.Browser.Selenium">
-<msg time="2026-11-27T15:13:31.039109" level="INFO">Clicking button 'id:add-to-cart-sauce-labs-backpack'.</msg>
+<msg time="2026-11-28T18:17:49.261245" level="INFO">Clicking button 'id:add-to-cart-sauce-labs-backpack'.</msg>
 <arg>id:add-to-cart-sauce-labs-backpack</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-27T15:13:31.038947" elapsed="0.024265"/>
+<status status="PASS" start="2026-11-28T18:17:49.260904" elapsed="0.024481"/>
 </kw>
-<status status="PASS" start="2026-11-27T15:13:30.931251" elapsed="0.132029"/>
+<status status="PASS" start="2026-11-28T18:17:49.144569" elapsed="0.140880"/>
 </kw>
 <kw name="Open shopping cart">
 <kw name="Click Element" owner="RPA.Browser.Selenium">
-<msg time="2026-11-27T15:13:31.063702" level="INFO">Clicking element 'class:shopping_cart_link'.</msg>
+<msg time="2026-11-28T18:17:49.285912" level="INFO">Clicking element 'class:shopping_cart_link'.</msg>
 <arg>class:shopping_cart_link</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-27T15:13:31.063586" elapsed="0.027441"/>
+<status status="PASS" start="2026-11-28T18:17:49.285793" elapsed="0.029396"/>
 </kw>
 <kw name="Wait Until Element Is Visible" owner="RPA.Browser.Selenium">
 <arg>id:checkout</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2026-11-27T15:13:31.091161" elapsed="0.221010"/>
+<status status="PASS" start="2026-11-28T18:17:49.315330" elapsed="0.221704"/>
 </kw>
-<status status="PASS" start="2026-11-27T15:13:31.063411" elapsed="0.248922"/>
+<status status="PASS" start="2026-11-28T18:17:49.285581" elapsed="0.251625"/>
 </kw>
 <kw name="Start checkout">
 <kw name="Click Button" owner="RPA.Browser.Selenium">
-<msg time="2026-11-27T15:13:31.313205" level="INFO">Clicking button 'id:checkout'.</msg>
+<msg time="2026-11-28T18:17:49.538083" level="INFO">Clicking button 'id:checkout'.</msg>
 <arg>id:checkout</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-27T15:13:31.312957" elapsed="0.045287"/>
+<status status="PASS" start="2026-11-28T18:17:49.537845" elapsed="0.039857"/>
 </kw>
 <kw name="Wait Until Location Contains" owner="RPA.Browser.Selenium">
 <arg>checkout-step-one.html</arg>
 <doc>Waits until the current URL contains ``expected``.</doc>
-<status status="PASS" start="2026-11-27T15:13:31.358377" elapsed="0.011373"/>
+<status status="PASS" start="2026-11-28T18:17:49.577970" elapsed="0.003173"/>
 </kw>
-<status status="PASS" start="2026-11-27T15:13:31.312635" elapsed="0.057171"/>
+<status status="PASS" start="2026-11-28T18:17:49.537518" elapsed="0.043697"/>
 </kw>
 <kw name="Enter checkout information">
 <kw name="Wait Until Element Is Visible" owner="RPA.Browser.Selenium">
 <arg>id:first-name</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2026-11-27T15:13:31.370084" elapsed="0.007369"/>
+<status status="PASS" start="2026-11-28T18:17:49.581545" elapsed="0.006550"/>
 </kw>
 <kw name="Input Text" owner="RPA.Browser.Selenium">
-<msg time="2026-11-27T15:13:31.377657" level="INFO">Typing text 'Test' into text field 'id:first-name'.</msg>
+<msg time="2026-11-28T18:17:49.588318" level="INFO">Typing text 'Test' into text field 'id:first-name'.</msg>
 <arg>id:first-name</arg>
 <arg>${FIRST_NAME}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-27T15:13:31.377537" elapsed="0.029741"/>
+<status status="PASS" start="2026-11-28T18:17:49.588187" elapsed="0.030920"/>
 </kw>
 <kw name="Input Text" owner="RPA.Browser.Selenium">
-<msg time="2026-11-27T15:13:31.407556" level="INFO">Typing text 'User' into text field 'id:last-name'.</msg>
+<msg time="2026-11-28T18:17:49.619414" level="INFO">Typing text 'User' into text field 'id:last-name'.</msg>
 <arg>id:last-name</arg>
 <arg>${LAST_NAME}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-27T15:13:31.407405" elapsed="0.023028"/>
+<status status="PASS" start="2026-11-28T18:17:49.619243" elapsed="0.024357"/>
 </kw>
 <kw name="Input Text" owner="RPA.Browser.Selenium">
-<msg time="2026-11-27T15:13:31.430677" level="INFO">Typing text '00100' into text field 'id:postal-code'.</msg>
+<msg time="2026-11-28T18:17:49.643849" level="INFO">Typing text '00100' into text field 'id:postal-code'.</msg>
 <arg>id:postal-code</arg>
 <arg>${POSTAL_CODE}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-27T15:13:31.430537" elapsed="0.026550"/>
+<status status="PASS" start="2026-11-28T18:17:49.643702" elapsed="0.024981"/>
 </kw>
 <kw name="Click Button" owner="RPA.Browser.Selenium">
-<msg time="2026-11-27T15:13:31.457324" level="INFO">Clicking button 'id:continue'.</msg>
+<msg time="2026-11-28T18:17:49.668914" level="INFO">Clicking button 'id:continue'.</msg>
 <arg>id:continue</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-27T15:13:31.457202" elapsed="0.031085"/>
+<status status="PASS" start="2026-11-28T18:17:49.668785" elapsed="0.030840"/>
 </kw>
-<status status="PASS" start="2026-11-27T15:13:31.369943" elapsed="0.118431"/>
+<status status="PASS" start="2026-11-28T18:17:49.581382" elapsed="0.118317"/>
 </kw>
 <kw name="Review and finish order">
 <kw name="Wait Until Element Is Visible" owner="RPA.Browser.Selenium">
 <arg>id:finish</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2026-11-27T15:13:31.488715" elapsed="0.011084"/>
+<status status="PASS" start="2026-11-28T18:17:49.700020" elapsed="0.009905"/>
 </kw>
 <kw name="Page Should Contain" owner="RPA.Browser.Selenium">
-<msg time="2026-11-27T15:13:31.507585" level="INFO">Current page contains text 'Sauce Labs Backpack'.</msg>
+<msg time="2026-11-28T18:17:49.717936" level="INFO">Current page contains text 'Sauce Labs Backpack'.</msg>
 <arg>Sauce Labs Backpack</arg>
 <doc>Verifies that current page contains ``text``.</doc>
-<status status="PASS" start="2026-11-27T15:13:31.499918" elapsed="0.007718"/>
+<status status="PASS" start="2026-11-28T18:17:49.710057" elapsed="0.007934"/>
 </kw>
 <kw name="Click Button" owner="RPA.Browser.Selenium">
-<msg time="2026-11-27T15:13:31.507824" level="INFO">Clicking button 'id:finish'.</msg>
+<msg time="2026-11-28T18:17:49.718196" level="INFO">Clicking button 'id:finish'.</msg>
 <arg>id:finish</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-27T15:13:31.507715" elapsed="0.024221"/>
+<status status="PASS" start="2026-11-28T18:17:49.718080" elapsed="0.031091"/>
 </kw>
-<status status="PASS" start="2026-11-27T15:13:31.488550" elapsed="0.043449"/>
+<status status="PASS" start="2026-11-28T18:17:49.699862" elapsed="0.049380"/>
 </kw>
 <kw name="Verify order confirmation">
 <kw name="Wait Until Page Contains" owner="RPA.Browser.Selenium">
 <arg>Thank you for your order!</arg>
 <doc>Waits until ``text`` appears on the current page.</doc>
-<status status="PASS" start="2026-11-27T15:13:31.532294" elapsed="0.004243"/>
+<status status="PASS" start="2026-11-28T18:17:49.749595" elapsed="0.218197"/>
 </kw>
 <kw name="Page Should Contain" owner="RPA.Browser.Selenium">
-<msg time="2026-11-27T15:13:31.540376" level="INFO">Current page contains text 'Thank you for your order!'.</msg>
+<msg time="2026-11-28T18:17:49.973909" level="INFO">Current page contains text 'Thank you for your order!'.</msg>
 <arg>Thank you for your order!</arg>
 <doc>Verifies that current page contains ``text``.</doc>
-<status status="PASS" start="2026-11-27T15:13:31.536638" elapsed="0.003774"/>
+<status status="PASS" start="2026-11-28T18:17:49.968061" elapsed="0.005922"/>
 </kw>
-<kw name="Close Browser" owner="RPA.Browser.Selenium">
-<doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-11-27T15:13:31.540474" elapsed="0.076745"/>
+<status status="PASS" start="2026-11-28T18:17:49.749442" elapsed="0.224626"/>
 </kw>
-<status status="PASS" start="2026-11-27T15:13:31.532149" elapsed="0.085152"/>
+<kw name="Close All Browsers" owner="RPA.Browser.Selenium" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-11-28T18:17:49.974388" elapsed="0.100217"/>
 </kw>
-<status status="PASS" start="2026-11-27T15:13:28.653842" elapsed="2.963588"/>
+<status status="PASS" start="2026-11-28T18:17:45.655963" elapsed="4.418755"/>
+</test>
+<test id="s1-t2" name=" TS-08: Checkout with missing postal code" line="26">
+<kw name="Open the Swag Labs website">
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2026-11-28T18:17:50.075556" level="INFO">${prefs} = {'credentials_enable_service': False, 'profile.password_manager_enabled': False, 'profile.password_manager_leak_detection': False}</msg>
+<var>${prefs}</var>
+<arg>credentials_enable_service=${False}</arg>
+<arg>profile.password_manager_enabled=${False}</arg>
+<arg>profile.password_manager_leak_detection=${False}</arg>
+<doc>Creates and returns a dictionary based on the given `items`.</doc>
+<status status="PASS" start="2026-11-28T18:17:50.075285" elapsed="0.000287"/>
+</kw>
+<kw name="Open Available Browser" owner="RPA.Browser.Selenium">
+<msg time="2026-11-28T18:17:50.246742" level="INFO">Downloaded webdriver to: /Users/oonakarkkainen/.robocorp/webdrivers/.wdm/drivers/chromedriver/mac-arm64/158.0.8127/chromedriver-mac-arm64/chromedriver</msg>
+<msg time="2026-11-28T18:17:50.414812" level="INFO">Webdriver version taken into use: ChromeDriver 158.0.8127.88 (0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e-refs/branch-heads/8127_36@{#32})
+</msg>
+<msg time="2026-11-28T18:17:50.415239" level="INFO">Creating an instance of the Chrome WebDriver.</msg>
+<msg time="2026-11-28T18:17:50.902967" level="INFO">Created chrome browser (version 158.0.8127) with arguments: --disable-dev-shm-usage --disable-web-security --allow-running-insecure-content --no-sandbox</msg>
+<msg time="2026-11-28T18:17:50.903086" level="INFO" html="true">&lt;p&gt;Attempted combinations:&lt;/p&gt;&lt;div class="doc"&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Browser&lt;/th&gt;&lt;th&gt;Download&lt;/th&gt;&lt;th&gt;Error&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;chrome&lt;/td&gt;&lt;td&gt;False&lt;/td&gt;&lt;td&gt;Message: Webdriver executable 'chromedriver' is not in PATH (with disabled Selenium Manager)
+&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;chrome&lt;/td&gt;&lt;td&gt;True&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;</msg>
+<msg time="2026-11-28T18:17:50.903138" level="INFO">Opening url 'https://www.saucedemo.com'</msg>
+<arg>${URL}</arg>
+<arg>browser_selection=chrome</arg>
+<arg>preferences=${prefs}</arg>
+<doc>Attempts to open a browser on the user's device from a set of
+supported browsers. Automatically downloads a corresponding webdriver
+if none is already installed.</doc>
+<status status="PASS" start="2026-11-28T18:17:50.075692" elapsed="1.031946"/>
+</kw>
+<status status="PASS" start="2026-11-28T18:17:50.075132" elapsed="1.032749"/>
+</kw>
+<kw name="Log in">
+<kw name="Input Text" owner="RPA.Browser.Selenium">
+<msg time="2026-11-28T18:17:51.112925" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<arg>id:user-name</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T18:17:51.108502" elapsed="0.082393"/>
+</kw>
+<kw name="Input Password" owner="RPA.Browser.Selenium">
+<msg time="2026-11-28T18:17:51.191187" level="INFO">Typing password into text field 'id:password'.</msg>
+<msg time="2026-11-28T18:17:51.202190" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id:password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T18:17:51.191026" elapsed="0.025580"/>
+</kw>
+<kw name="Click Button" owner="RPA.Browser.Selenium">
+<msg time="2026-11-28T18:17:51.216850" level="INFO">Clicking button 'id:login-button'.</msg>
+<arg>id:login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T18:17:51.216717" elapsed="0.025804"/>
+</kw>
+<status status="PASS" start="2026-11-28T18:17:51.108226" elapsed="0.134365"/>
+</kw>
+<kw name="Add product to cart">
+<kw name="Wait Until Element Is Visible" owner="RPA.Browser.Selenium">
+<arg>id:add-to-cart-sauce-labs-backpack</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T18:17:51.242871" elapsed="0.226070"/>
+</kw>
+<kw name="Click Button" owner="RPA.Browser.Selenium">
+<msg time="2026-11-28T18:17:51.469193" level="INFO">Clicking button 'id:add-to-cart-sauce-labs-backpack'.</msg>
+<arg>id:add-to-cart-sauce-labs-backpack</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T18:17:51.469052" elapsed="0.024783"/>
+</kw>
+<status status="PASS" start="2026-11-28T18:17:51.242724" elapsed="0.251182"/>
+</kw>
+<kw name="Open shopping cart">
+<kw name="Click Element" owner="RPA.Browser.Selenium">
+<msg time="2026-11-28T18:17:51.494393" level="INFO">Clicking element 'class:shopping_cart_link'.</msg>
+<arg>class:shopping_cart_link</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T18:17:51.494262" elapsed="0.029244"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="RPA.Browser.Selenium">
+<arg>id:checkout</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T18:17:51.523624" elapsed="0.215932"/>
+</kw>
+<status status="PASS" start="2026-11-28T18:17:51.494099" elapsed="0.245607"/>
+</kw>
+<kw name="Start checkout">
+<kw name="Click Button" owner="RPA.Browser.Selenium">
+<msg time="2026-11-28T18:17:51.740560" level="INFO">Clicking button 'id:checkout'.</msg>
+<arg>id:checkout</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T18:17:51.740329" elapsed="0.038006"/>
+</kw>
+<kw name="Wait Until Location Contains" owner="RPA.Browser.Selenium">
+<arg>checkout-step-one.html</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-11-28T18:17:51.778488" elapsed="0.002740"/>
+</kw>
+<status status="PASS" start="2026-11-28T18:17:51.740013" elapsed="0.041324"/>
+</kw>
+<kw name="Enter checkout information without postal code">
+<kw name="Input Text" owner="RPA.Browser.Selenium">
+<msg time="2026-11-28T18:17:51.781791" level="INFO">Typing text 'Test' into text field 'id:first-name'.</msg>
+<arg>id:first-name</arg>
+<arg>${FIRST_NAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T18:17:51.781656" elapsed="0.033718"/>
+</kw>
+<kw name="Input Text" owner="RPA.Browser.Selenium">
+<msg time="2026-11-28T18:17:51.815680" level="INFO">Typing text 'User' into text field 'id:last-name'.</msg>
+<arg>id:last-name</arg>
+<arg>${LAST_NAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T18:17:51.815527" elapsed="0.024560"/>
+</kw>
+<kw name="Click Button" owner="RPA.Browser.Selenium">
+<msg time="2026-11-28T18:17:51.840275" level="INFO">Clicking button 'id:continue'.</msg>
+<arg>id:continue</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T18:17:51.840171" elapsed="0.027304"/>
+</kw>
+<status status="PASS" start="2026-11-28T18:17:51.781487" elapsed="0.086048"/>
+</kw>
+<kw name="Verify postal code error">
+<kw name="Wait Until Page Contains" owner="RPA.Browser.Selenium">
+<arg>Error: Postal Code is required</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-11-28T18:17:51.867945" elapsed="0.003653"/>
+</kw>
+<status status="PASS" start="2026-11-28T18:17:51.867770" elapsed="0.003873"/>
+</kw>
+<kw name="Close All Browsers" owner="RPA.Browser.Selenium" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-11-28T18:17:51.871782" elapsed="0.071626"/>
+</kw>
+<status status="PASS" start="2026-11-28T18:17:50.074918" elapsed="1.868585"/>
 </test>
 <doc>TS-07: Successful checkout with valid information.</doc>
-<status status="PASS" start="2026-11-27T15:13:28.391690" elapsed="3.226055"/>
+<status status="PASS" start="2026-11-28T18:17:45.407034" elapsed="6.536812"/>
 </suite>
 <statistics>
 <total>
-<stat pass="1" fail="0" skip="0">All Tasks</stat>
+<stat pass="2" fail="0" skip="0">All Tasks</stat>
 </total>
 <tag>
 </tag>
 <suite>
-<stat name="Checkout" id="s1" pass="1" fail="0" skip="0">Checkout</stat>
+<stat name="Checkout" id="s1" pass="2" fail="0" skip="0">Checkout</stat>
 </suite>
 </statistics>
 <errors>
