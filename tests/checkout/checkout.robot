@@ -1,6 +1,6 @@
 
 *** Settings ***
-Documentation    TS-07: Successful checkout with valid information.
+Documentation    Checkout tests with valid and missing information             
 Library          RPA.Browser.Selenium
 Task Teardown    Close All Browsers
 
