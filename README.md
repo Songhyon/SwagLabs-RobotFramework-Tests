@@ -32,15 +32,18 @@ Test-design techniques
 The test design techniques used in this project are equivalence partitioning, error guessing and use case testing. Equivalence partitioning is used to divide inputs into valid and invalid groups, such as correct and incorrect login credentials or missing checkout information. Error guessing helps identify possible problems, such as errors caused by common user mistakes. Use case testing focuses on complete user journeys, such as logging in, adding products to the shopping cart and completing the checkout process.
 
 Test scenarios:
-Authentication (Joachim)
+Authentication (Joachim):
 
-Test scenario 1: Login with valid credentials.
+Test case 1 (TS-01): Login with correct credentials
 
-Products and Shopping Cart (Anthony)
+Products and Shopping Cart (Anthony):
 
-Test scenario 1: Sort products by name and price
-Test scenario 2: View product details and return to product list
-Test scenario 3: Add product to cart
-Test scenario 4: Remove product from cart
-Checkout (Oona)
-Test scenario 1:  Complete checkout with valid information
+Test case 4(TS-06): Remove product from cart
+
+Test case 3(TS-05): Add product to cart
+
+Checkout (Oona):
+
+Test case 1 (TS-07): Successful checkout with valid information
+
+
