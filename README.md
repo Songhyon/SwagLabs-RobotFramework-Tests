@@ -48,4 +48,6 @@ Checkout (Oona):
 
 Test case 1 (TS-07) Successful checkout with valid information
 
+Additional test: Checkout with missing postal code
+
 
