@@ -34,16 +34,16 @@ The test design techniques used in this project are equivalence partitioning, er
 Test scenarios:
 Authentication (Joachim):
 
-Test case 1 (TS-01): Login with correct credentials
+Test case 1 (TS-01) Login with correct credentials
 
 Products and Shopping Cart (Anthony):
 
-Test case 4(TS-06): Remove product from cart
+Test case 4(TS-06) Remove product from cart
 
-Test case 3(TS-05): Add product to cart
+Test case 3(TS-05) Add product to cart
 
 Checkout (Oona):
 
-Test case 1 (TS-07): Successful checkout with valid information
+Test case 1 (TS-07) Successful checkout with valid information
 
 
