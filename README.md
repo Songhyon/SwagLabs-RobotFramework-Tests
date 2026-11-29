@@ -3,10 +3,12 @@ Robot Framework test automation for Swag Labs (sauceemo.com) – Laurea Fundamen
 Anthony Ha, Oona Kärkkäinen, Joachim Pehkonen (Team 13)
 
 Project/application description
+
 The name of the application is Swag Labs. Swag Labs is a demo online shopping website designed for software testing. Users can browse different products, such as clothes, bags and bike lights. The primary users are customers who want to browse products and shop online.
 
 The main functionalities of the application include user login and logout, browsing products, viewing product details and sorting products by name or by price. Users can also add and remove products from the shopping cart. The application allows users to complete the checkout process by entering their personal information, reviewing their order and completing the purchase.
 Testing Objectives
+
 The objective of this project is to verify that the main user journeys of Swag Labs work correctly. Including login, product browsing, shopping cart and checkout. The aim is to automate frequently repeated test scenarios using Robot Framework and Playwright.
 Scope
 Our scope during this project is to focus on these topics:
