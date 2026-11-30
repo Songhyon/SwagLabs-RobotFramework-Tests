@@ -23,7 +23,7 @@ TS-07: Successful checkout with valid information
     Review and finish order
     Verify order confirmation
 
- Checkout with missing postal code 
+Checkout with missing postal code 
     Open the Swag Labs website
     Log in
     Add product to cart
