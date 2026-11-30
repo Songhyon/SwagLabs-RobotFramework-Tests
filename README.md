@@ -48,7 +48,7 @@ The test design techniques used in this project are equivalence partitioning, er
 
 Swag Labs is available during the testing period.
 The test users (standard_user, problem_user, locked_out_user) and the password (secret_sauce) stay the same.
-All team members have Playwright installed and can use the shared GitHub repository.
+All team members have Robotframework installed and can use the shared GitHub repository.
 
 **Risks**
 
