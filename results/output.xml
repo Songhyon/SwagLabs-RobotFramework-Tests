@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.5.1 (Python 3.11.9 on win32)" generated="2026-11-30T17:14:06.435577" rpa="false" schemaversion="5">
+<suite id="s1" name="SwagLabs-RobotFramework-Tests" source="c:\Users\Joachim Pehkonen\OneDrive\Koulutehtävät\Fundamentals of Functional Testing\RobotFramework\SwagLabs-RobotFramework-Tests">
+<suite id="s1-s1" name="Tests" source="c:\Users\Joachim Pehkonen\OneDrive\Koulutehtävät\Fundamentals of Functional Testing\RobotFramework\SwagLabs-RobotFramework-Tests\tests">
+<suite id="s1-s1-s1" name="Login" source="c:\Users\Joachim Pehkonen\OneDrive\Koulutehtävät\Fundamentals of Functional Testing\RobotFramework\SwagLabs-RobotFramework-Tests\tests\login">
+<suite id="s1-s1-s1-s1" name="Login" source="c:\Users\Joachim Pehkonen\OneDrive\Koulutehtävät\Fundamentals of Functional Testing\RobotFramework\SwagLabs-RobotFramework-Tests\tests\login\login.robot">
+<test id="s1-s1-s1-s1-t1" name="Successful login" line="16">
+<kw name="Open the intranet website">
+<kw name="Open Available Browser" owner="RPA.Browser.Selenium">
+<msg time="2026-11-30T17:14:08.006996" level="INFO">Downloaded webdriver to: C:\Users\Joachim Pehkonen\AppData\Local\robocorp\webdrivers\.wdm\drivers\chromedriver\win64\158.0.8127\chromedriver-win64/chromedriver.exe</msg>
+<msg time="2026-11-30T17:14:08.022779" level="INFO">Webdriver version taken into use: ChromeDriver 158.0.8127.88 (0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e-refs/branch-heads/8127_36@{#32})
+</msg>
+<msg time="2026-11-30T17:14:08.025821" level="INFO">Creating an instance of the Chrome WebDriver.</msg>
+<msg time="2026-11-30T17:14:08.784180" level="INFO">Created Chrome browser (version 158.0.8127) with arguments: --disable-dev-shm-usage --disable-web-security --allow-running-insecure-content --no-sandbox</msg>
+<msg time="2026-11-30T17:14:08.784180" level="INFO" html="true">&lt;p&gt;Attempted combinations:&lt;/p&gt;&lt;div class="doc"&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Browser&lt;/th&gt;&lt;th&gt;Download&lt;/th&gt;&lt;th&gt;Error&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Chrome&lt;/td&gt;&lt;td&gt;False&lt;/td&gt;&lt;td&gt;Message: Webdriver executable 'chromedriver' is not in PATH (with disabled Selenium Manager)
+&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Chrome&lt;/td&gt;&lt;td&gt;True&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;</msg>
+<msg time="2026-11-30T17:14:08.784180" level="INFO">Opening url 'https://www.saucedemo.com/'</msg>
+<arg>${url}</arg>
+<doc>Attempts to open a browser on the user's device from a set of
+supported browsers. Automatically downloads a corresponding webdriver
+if none is already installed.</doc>
+<status status="PASS" start="2026-11-30T17:14:06.723862" elapsed="2.714198"/>
+</kw>
+<status status="PASS" start="2026-11-30T17:14:06.723352" elapsed="2.715213"/>
+</kw>
+<kw name="Set Selenium Speed" owner="RPA.Browser.Selenium">
+<arg>1</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2026-11-30T17:14:09.438565" elapsed="0.000539"/>
+</kw>
+<kw name="Use Credentials">
+<kw name="Input Text" owner="RPA.Browser.Selenium">
+<msg time="2026-11-30T17:14:09.440120" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<arg>id:user-name</arg>
+<arg>${user}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T17:14:09.439613" elapsed="3.048176"/>
+</kw>
+<kw name="Input Password" owner="RPA.Browser.Selenium">
+<msg time="2026-11-30T17:14:12.488801" level="INFO">Typing password into text field 'id:password'.</msg>
+<msg time="2026-11-30T17:14:14.503655" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id:password</arg>
+<arg>${pass}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T17:14:12.488296" elapsed="3.037655"/>
+</kw>
+<kw name="Click Button" owner="RPA.Browser.Selenium">
+<msg time="2026-11-30T17:14:15.526962" level="INFO">Clicking button 'id:login-button'.</msg>
+<arg>id:login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T17:14:15.526458" elapsed="3.038148"/>
+</kw>
+<arg>${standard_username}</arg>
+<arg>${password}</arg>
+<status status="PASS" start="2026-11-30T17:14:09.439613" elapsed="9.124993"/>
+</kw>
+<kw name="Location Should Be" owner="RPA.Browser.Selenium">
+<msg time="2026-11-30T17:14:19.568803" level="INFO">Current location is 'https://www.saucedemo.com/inventory.html'.</msg>
+<arg>${webs}</arg>
+<doc>Verifies that the current URL is exactly ``url``.</doc>
+<status status="PASS" start="2026-11-30T17:14:18.565116" elapsed="1.003687"/>
+</kw>
+<kw name="Page Should Contain" owner="RPA.Browser.Selenium">
+<msg time="2026-11-30T17:14:21.577041" level="INFO">Current page contains text 'Products'.</msg>
+<arg>Products</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-11-30T17:14:19.569317" elapsed="2.007724"/>
+</kw>
+<kw name="Close All Browsers" owner="RPA.Browser.Selenium" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-11-30T17:14:21.577549" elapsed="3.055579"/>
+</kw>
+<status status="PASS" start="2026-11-30T17:14:06.721317" elapsed="17.911811"/>
+</test>
+<doc>Testing different credentials and checking that logging in with incorrect credentials isn't possible, locked users can't login and that normal users can access the website with correct credentials.</doc>
+<status status="PASS" start="2026-11-30T17:14:06.460539" elapsed="18.183759"/>
+</suite>
+<status status="PASS" start="2026-11-30T17:14:06.457472" elapsed="18.191930"/>
+</suite>
+<status status="PASS" start="2026-11-30T17:14:06.454929" elapsed="18.196519"/>
+</suite>
+<status status="PASS" start="2026-11-30T17:14:06.439141" elapsed="18.216375"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="SwagLabs-RobotFramework-Tests" id="s1" pass="1" fail="0" skip="0">SwagLabs-RobotFramework-Tests</stat>
+<stat name="Tests" id="s1-s1" pass="1" fail="0" skip="0">SwagLabs-RobotFramework-Tests.Tests</stat>
+<stat name="Login" id="s1-s1-s1" pass="1" fail="0" skip="0">SwagLabs-RobotFramework-Tests.Tests.Login</stat>
+<stat name="Login" id="s1-s1-s1-s1" pass="1" fail="0" skip="0">SwagLabs-RobotFramework-Tests.Tests.Login.Login</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

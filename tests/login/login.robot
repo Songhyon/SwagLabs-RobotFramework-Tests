@@ -1,10 +1,12 @@
 *** Settings ***
 Documentation       Testing different credentials and checking that logging in with incorrect credentials isn't possible, locked users can't login and that normal users can access the website with correct credentials.
 Library             RPA.Browser.Selenium
+Test Teardown       Close All Browsers
 
 
 *** Variables ***
 ${url}         https://www.saucedemo.com/
+${webs}        https://www.saucedemo.com/inventory.html
 ${standard_username}    standard_user
 ${incorrect_username}    incorrect_user
 ${locked_username}    locked_out_user
@@ -15,19 +17,27 @@ Successful login
     Open the intranet website
     Set Selenium Speed    1
     Use Credentials  ${standard_username}  ${password}
+    Location Should Be  ${webs}
+    Page Should Contain  Products
 
 
 Unsuccessful login with incorrect credentials
     Open the intranet website
     Set Selenium Speed    1
     Use Credentials    ${incorrect_username}  ${password}
+    Element Should Be Visible  css:[data-test="error"]
+    Element Should Contain  css:[data-test="error"]  Epic sadface: Username and password do not match any user in this service
+    Location Should Be  ${url}
 
 
 Unsuccessful login with locked account
     Open the intranet website
     Set Selenium Speed    1
     Use Credentials    ${locked_username}  ${password}
-
+    Element Should Be Visible  css:[data-test="error"]
+    Element Should Contain    css:[data-test="error"]  Epic sadface: Sorry, this user has been locked out.
+    Location Should Be  ${url}
+    
 
 *** Comments ***
 
