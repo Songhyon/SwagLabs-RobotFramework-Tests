@@ -1,6 +1,7 @@
 *** Settings ***
 Documentation       Testing different credentials and checking that logging in with incorrect credentials isn't possible, locked users can't login and that normal users can access the website with correct credentials.
-Library             RPA.Browser.Selenium
+Library             SeleniumLibrary
+Test Teardown       Close All Browsers
 
 
 *** Variables ***
@@ -43,7 +44,7 @@ Expected outcome: Locked user account can't access the Swag Labs website and wil
 
 *** Keywords ***
 Open the intranet website
-    Open Available Browser    ${url}
+    Open Browser    ${url}    chrome
 
 Use Credentials
     [Arguments]    ${user}    ${pass}

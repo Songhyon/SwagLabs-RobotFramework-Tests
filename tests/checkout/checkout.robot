@@ -1,7 +1,7 @@
 
 *** Settings ***
 Documentation    Checkout tests with valid and missing information             
-Library          RPA.Browser.Selenium
+Library          SeleniumLibrary
 Test Teardown    Close All Browsers
 
 *** Variables ***
@@ -36,11 +36,7 @@ Checkout with missing postal code
 
 
 Open the Swag Labs website
-    ${prefs}=    Create Dictionary
-    ...    credentials_enable_service=${False}
-    ...    profile.password_manager_enabled=${False}
-    ...    profile.password_manager_leak_detection=${False}
-    Open Available Browser    ${URL}    browser_selection=chrome    preferences=${prefs}
+    Open Browser    ${URL}    chrome    options=add_experimental_option("prefs", {"credentials_enable_service": False, "profile.password_manager_enabled": False, "profile.password_manager_leak_detection": False})
 
 
 Log in

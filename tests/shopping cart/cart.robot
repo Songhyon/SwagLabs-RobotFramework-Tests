@@ -19,7 +19,7 @@ TS-06 Remove Product From Cart
     [Tags]    cart    positive
     Add Backpack To Cart
     Open Cart
-    Click Button    id:remove-sauce-labs-backpack
+    Remove Backpack From Cart
     Page Should Not Contain Element    css:.cart_item
     Page Should Not Contain Element    css:.shopping_cart_badge
 
@@ -32,7 +32,16 @@ Empty Cart Shows No Products
 
 *** Keywords ***
 Add Backpack To Cart
-    Click Button    id:add-to-cart-sauce-labs-backpack
+    Wait Until Element Is Visible    id:add-to-cart-sauce-labs-backpack
+    Wait Until Keyword Succeeds    3x    1s    Click Button    id:add-to-cart-sauce-labs-backpack
+    Wait Until Element Is Visible    id:remove-sauce-labs-backpack
 
 Open Cart
-    Click Element    css:.shopping_cart_link
+    Wait Until Element Is Visible    css:.shopping_cart_link
+    Wait Until Keyword Succeeds    3x    1s    Click Element    css:.shopping_cart_link
+    Wait Until Location Contains    cart.html
+
+Remove Backpack From Cart
+    Wait Until Element Is Visible    id:remove-sauce-labs-backpack
+    Wait Until Keyword Succeeds    3x    1s    Click Button    id:remove-sauce-labs-backpack
+    Wait Until Page Does Not Contain Element    css:.cart_item
