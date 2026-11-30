@@ -2,7 +2,7 @@
 *** Settings ***
 Documentation    Checkout tests with valid and missing information             
 Library          RPA.Browser.Selenium
-Task Teardown    Close All Browsers
+Test Teardown    Close All Browsers
 
 *** Variables ***
 ${URL}            https://www.saucedemo.com 
@@ -12,7 +12,7 @@ ${FIRST_NAME}     Test
 ${LAST_NAME}      User
 ${POSTAL_CODE}    00100
 
-*** Tasks ***
+*** Test Cases ***
 TS-07: Successful checkout with valid information
     Open the Swag Labs website
     Log in
